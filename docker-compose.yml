@@ -1,0 +1,26 @@
+services:
+  findora:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "3001:3001"
+    environment:
+      NODE_ENV: production
+      PORT: 3001
+      SERVE_WEB_DIST: "true"
+      COOKIE_SECURE: "${COOKIE_SECURE:-true}"
+      TRUST_PROXY: "${TRUST_PROXY:-true}"
+      SEED_DEMO_DATA: "false"
+      CORS_ORIGIN: "${CORS_ORIGIN:?Set CORS_ORIGIN to approved HTTPS frontend origin}"
+      APP_HMAC_SECRET: "${APP_HMAC_SECRET:?Set APP_HMAC_SECRET (>= 32 chars)}"
+      DATABASE_PATH: /data/findora.sqlite
+      UPLOAD_STORAGE_DIR: /storage/uploads
+      GEMINI_API_KEY: "${GEMINI_API_KEY:-}"
+    volumes:
+      # Persistent disk storage required: do NOT use ephemeral containers for SQLite or uploads
+      - findora_data:/data
+      - findora_uploads:/storage/uploads
+
+volumes:
+  findora_data:
+  findora_uploads:

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#090E1A"/>
+  <rect x="24" y="24" width="592" height="352" rx="16" fill="#0D1322" stroke="#1E293B" stroke-width="2"/>
+  <rect x="250" y="96" width="140" height="224" rx="28" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2.5"/>
+  <rect x="272" y="64" width="96" height="36" rx="10" fill="#0F172A" stroke="#64748B" stroke-width="2"/>
+  <polygon points="320,178 352,196 352,232 320,250 288,232 288,196" fill="#E2E8F0"/>
+  <polygon points="320,190 340,202 340,226 320,238 300,226 300,202" fill="#0D1322"/>
+  <text x="320" y="348" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="14">SCHEMATIC INTAKE THUMBNAIL · NAVY BOTTLE + HEX STICKER</text>
+</svg>
