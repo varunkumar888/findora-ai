@@ -10,6 +10,8 @@ build/
 *.db
 uploads/
 data/
+# Source modules named data/ must still be committed (only runtime data dirs are ignored)
+!apps/web/src/data/
 storage/
 coverage/
 .vite/

@@ -1,0 +1,11 @@
+# Netlify config for the @findora/web package (package directory: apps/web).
+# Paths are relative to the base directory (repo root).
+[build]
+  command = "npm --workspace @findora/web run build"
+  publish = "apps/web/dist"
+
+# Client-side routing (react-router): serve the SPA shell for deep links.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
